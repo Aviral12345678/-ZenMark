@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZenMark | Modern Bookmark Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <h1>ZenMark</h1>
+      <p class="subtitle">Your digital space, organized.</p>
+
+      <div class="stats-bar">
+        <span id="total-count">0 Bookmarks</span>
+      </div>
+
+      <div class="input-container">
+        <div class="input-row">
+          <div class="input-group">
+            <input type="text" id="bookmark-name" placeholder="Name (e.g. GitHub)" autocomplete="off" />
+          </div>
+          <div class="input-group">
+            <input type="text" id="bookmark-tag" placeholder="Tag (e.g. Work, Dev)" autocomplete="off" />
+          </div>
+        </div>
+        <div class="input-group">
+          <input type="url" id="bookmark-url" placeholder="URL (https://...)" autocomplete="off" />
+        </div>
+        <button id="add-bookmark">Save Bookmark</button>
+      </div>
+
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search by name, URL, or tag..." autocomplete="off" />
+      </div>
+
+      <ul id="bookmark-list">
+        <!-- Bookmarks will be injected here -->
+      </ul>
+    </div>
+
+    <div id="notification-container"></div>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
